@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MoonCafe</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- AOS -->
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+
+<style>
+body{
+  font-family: Vazir;
+  overflow-x: hidden;
+}
+
+.header-scrolled{
+  background-color:#fff;
+  box-shadow: 0px 2px 2px rgb(1 41 112 / 10%);
+}
+
+.header{
+  transition: all 0.5s;
+  padding: 20px 0px;
+}
+
+@media (max-width: 992px){
+  .header{
+    background-color: #fff;
+  }
+}
+
+
+.intro{
+  width: 100%;
+  height: 100vh;
+  background: url(photos/yyyyy.jpg) top center no-repeat;
+  background-size: cover;
+}
+
+@media (max-width: 768px){
+  .intro{
+    height: auto;
+    padding: 100px 0;
+  }
+}
+
+.img2{
+  height: 400px;
+  width: 350px;
+}
+
+.img3{
+  height: 300px;
+  border-radius: 10%;
+  margin: 10px;
+  border: 3px solid #E2A16f;
+}
+
+.img4{
+  height: 400px;
+  width: 340px;
+  border-radius: 5%;
+  border: 3px solid #E2A16f;
+}
+
+.img22{
+  height: 250px;
+  width: 200px;
+  border-radius: 20px;
+}
+
+@media (max-width: 768px){
+  .img2,.img4,.img22{
+    width: 100%;
+    height: auto;
+  }
+}
+
+.hover-grow{
+  transition: all 0.5s;
+  background-color: #E2A16F;
+}
+.hover-grow:hover{
+  transform: scale(1.1);
+}
+
+.h3,.h2{
+  color: #E2A16F;
+}
+
+.co{
+  border: 3px solid #E2A16f;
+  border-radius: 5%;
+}
+
+.cb{
+  margin: 10px;
+  border: 3px solid #E2A16f;
+  border-radius: 10px;
+}
+
+.btn1,.btn2{
+  background-color: #E2A16F;
+}
+
+.icon i{
+  font-size: 44px;
+  color: #E2A16F;
+  margin: 10px;
+}
+
+.service .service1{
+  box-shadow: 0px 0 30px rgba(226,161,111,.58);
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 5px;
+  transition: all .5s;
+  border-bottom: 3px solid #E2A16F;
+}
+
+.service .service1 .icon{
+  color:#E2A16F;
+  background-color: rgba(226,161,111,.47);
+  font-size:36px;
+  padding:20px;
+}
+
+.service .service1:hover{
+  background-color:#E7A36F;
+  color:#fff;
+}
+
+.service .service1:hover .icon{
+  background:#fff;
+}
+
+@media (min-width: 992px){
+  .price .card:hover{
+    transform: scale(1.1);
+  }
+}
+
+.cantact .info-box{
+  background-color: rgba(226,161,111,.67);
+  padding: 30px;
+}
+
+.footer .link i{
+  font-size: 20px;
+  color: rgb(71,41,18);
+  padding: 5px;
+}
+
+.footer .fl a{
+  color:#000;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+  <!-- header -->
+    <header x-data="{navShow : false}" @scroll.window="navShow = window.scrollY > 50 ? true : false">
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" :class="{'header-scrolled : navShow'}">
+            <div class="container">
+              <a  class="navbar-brand" href="#"> <img src="photos/logo.jpg" alt="" width="30px" height="30px"> MoonCafe</a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">صفحه اصلی</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">درباره ما</a>
+                  </li>
+                  <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        منو
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                      <li><a class="dropdown-item" href="#">کاپوچینو</a></li>
+                      <li><a class="dropdown-item" href="#">امریکنو</a></li>
+                      <li><hr class="dropdown-divider"></li>
+                      <li><a class="dropdown-item" href="#">لته</a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link " href="#" tabindex="-1" >تماس با ما</a>
+                  </li>
+                </ul>
+             
+              </div>
+            </div>
+          </nav>
+    </header>
+<!-- first -->
+    <section class="intro align-items-center d-flex overflow-hidden">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class=" col1 col-12 col-lg-6">
+           <div class="col2 ">
+            <h1 class="fw-bold h3" data-aos="fade-up">به کافه طبیعت خوش آمدید</h1>
+            <h5 class="text-dark mt-3" data-aos="fade-up" data-aos-delay="400">کافه طبیعت جایی‌ست که طعم خوش قهوه با آرامش طبیعت در هم آمیخته است. در این کافه، صدای پرندگان، بوی درختان و منظره‌ای سرسبز، تجربه‌ای متفاوت از نوشیدن را برای مهمانان فراهم می‌کند؛ جایی برای رهایی از شلوغی شهر و لذت بردن از لحظه‌ها.</h5>
+             <button class=" hover-grow btn btn-lg  mt-3 " data-aos="zoom-out" data-aos-delay="400">کافه طبیعت</button>
+           </div>
+          </div>
+        
+        </div>
+      </div>
+    </section>
+<!-- tow -->
+    <section class="my-5 overflow-hidden">
+      <div class="container my-5">
+        <div class="row gx-0 gy-5 align-items-center">
+          <div class="col-lg-4 "  data-aos="zoom-out">
+            <img class="img-fluid mt-4 img2" src="photos/WhatsApp Image 2025-10-22 at 10.23.13_7b717c4f.jpg" alt="">
+           </div>
+          <div class="col-lg-8"  data-aos="zoom-out">
+           <div class="content">
+            <h1 class="h3">به کافه طبیعت خوش آمدید.</h1>
+            <h2 class="text-muted mt-3">کافه طبیعت جایی‌ست که طعم خوش قهوه با آرامش طبیعت در هم آمیخته است.</h2>
+            <p class="text-dark mt-3">کافه طبیعت جایی‌ست که طعم خوش قهوه با آرامش طبیعت در هم آمیخته است. در این کافه، صدای پرندگان، بوی درختان و منظره‌ای سرسبز، تجربه‌ای متفاوت از نوشیدن را برای مهمانان فراهم می‌کند؛ جایی برای رهایی از شلوغی شهر و لذت بردن از لحظه‌ها. کافه طبیعت جایی‌ست که طعم خوش قهوه با آرامش طبیعت در هم آمیخته است. در این کافه، صدای پرندگان، بوی درختان و منظره‌ای سرسبز، تجربه‌ای متفاوت از نوشیدن را برای مهمانان فراهم می‌کند؛ جایی برای رهایی از شلوغی شهر و لذت بردن از لحظه‌ها.</p>
+             <button class=" hover-grow btn btn-lg  mt-3 "> کافه طبیعت</button>
+           </div>
+          </div>
+         
+        </div>
+      </div>
+    </section>
+<!-- three -->
+    <section class="my-5 overflow-hidden">
+      <div class="container">
+        <div class="row mb-4">
+         <div class="col-12 text-center" data-aos="fade-down" data-aos-delay="400">
+           <h1 class="fw-bold text-muted"> کافه طبیعت</h1>
+           <h3>در کافه طبیعت  لذت زندگی خود را امتحان کنید <i c></i>.</h3>
+         </div>
+        </div>
+        <div class="row g-5">
+          <div class="col-md-4" data-aos="fade-down" data-aos-delay="200">
+            <div class="card shadow co">
+              <img  class="img3" src="photos/WhatsApp Image 2025-10-23 at 18.22.36_40bf44c1.jpg" class="card-img-top" alt="...">
+              <div class="card-body cb">
+                <h5 class="card-title">کافه طبیعت</h5>
+                <p class="card-text">کافه طبیعت جایی‌ست که طعم خوش قهوه با آرامش طبیعت در هم آمیخته است.</p>
+                <a href="#" class="btn btn1">طبیعت</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-down" data-aos-delay="200">
+            <div class="card shadow co">
+              <img class="img3" src="photos/WhatsApp Image 2025-10-20 at 17.24.49_f28431c2.jpg" class="card-img-top" alt="...">
+              <div class="card-body cb">
+                <h5 class="card-title"> کافه طبیعت</h5>
+                <p class="card-text">کافه طبیعت جایی‌ست که طعم خوش قهوه با آرامش طبیعت در هم آمیخته است.</p>
+                <a href="#" class="btn btn1"> طبیعت</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="fade-down" data-aos-delay="200">
+            <div class="card shadow co">
+              <img  class="img3" src="photos/WhatsApp Image 2025-10-23 at 18.32.29_7e501905.jpg" class="card-img-top" alt="...">
+              <div class="card-body cb">
+                <h5 class="card-title">کافه طبیعت</h5>
+                <p class="card-text">کافه طبیعت جایی‌ست که طعم خوش قهوه با آرامش طبیعت در هم آمیخته است.</p>
+                <a href="#" class="btn btn1">طبیعت</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- four -->
+    <section  class="py-5 icon overflow-hidden">
+      <div class="container">
+        <div class="row"  data-aos="fade-up" data-aos-delay="200"><h2 class="mb-5 h2">کافه طبیعت جایی که لذت فراوان را میبرید</h2></div>
+        <div class="row">
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <img class="img4" src="photos/WhatsApp Image 2025-10-22 at 12.02.03_9976b2fd.jpg" alt="">
+          </div>
+          <div class="col-lg-8">
+            <div class="row">
+              <div class="col-md-6 A" data-aos="fade-up" data-aos-delay="200">
+                <div class="d-flex">
+                  <i class="fas fa-building"></i>
+                 <div>
+                  <h3>آدرس ما</h3>
+                  <p class="text-muted mt-3">آدرس ما را به خاطر بسپارید.</p>
+                 </div>
+                </div>
+              </div>
+              <div class="col-md-6 A" data-aos="fade-up" data-aos-delay="200">
+                <div class="d-flex">
+                  <i class="fas fa-location-arrow"></i>
+                 <div>
+                  <h3>اشتراک گذاشتن</h3>
+                  <p class="text-muted mt-3">لطفا محصولات ما را با دوستان تان به اشتراک بگذارید.</p>
+                 </div>
+                </div>
+              </div>
+              <div class="col-md-6 A" data-aos="fade-up" data-aos-delay="200">
+                <div class="d-flex">
+                  <i class="fas fa-phone"></i>
+                 <div>
+                  <h3>تماس با ما</h3>
+                  <p class="text-muted mt-3">با ما در تماس باشید تا از محصولات ما باخبر شوید.</p>
+                 </div>
+                </div>
+              </div>
+              <div class="col-md-6 A" data-aos="fade-up" data-aos-delay="200">
+                <div class="d-flex">
+                  <i class="fas fa-heart"></i>
+                 <div>
+                  <h3>حمایت شما</h3>
+                  <p class="text-muted mt-3">حتما به پیج ما سر بزنید و حمایت کنید.</p>
+                 </div>
+                </div>
+              </div>
+              <div class="col-md-6 A" data-aos="fade-up" data-aos-delay="200">
+                <div class="d-flex">
+                  <i class="fas fa-camera "></i>
+                 <div>
+                  <h3>عکس های ما</h3>
+                  <p class="text-muted mt-3">از عکس های محصولات مان دیدن کنید.</p>
+                 </div>
+                </div>
+              </div>
+              <div class="col-md-6 A" data-aos="fade-up" data-aos-delay="200">
+                <div class="d-flex">
+                  <i class="fas fa-shopping-cart"></i>
+                 <div>
+                  <h3>خرید شما</h3>
+                  <p class="text-muted mt-3">از محصولات باکیفیت ما خرید کنید..</p>
+                 </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- five -->
+    <section class="counts py-5  overflow-hidden">
+      <div class="container">
+        <div class="row gy-3">
+          <div class="col-md-6 col-lg-3"  data-aos="fade-up"   data-aos-delay="400">
+            <div class="d-flex shadow p-3
+        align-items-center justify-content-center">
+              <i class="bi bi-emoji-smile me-3 color"></i>
+              <div>
+                <span class="fs-3 fw-bold  purecounter" 
+                        data-purecounter-start="0"
+            data-purecounter-end="7082">0</span>
+                <p>رضایت مردم</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3"  data-aos="fade-up"   data-aos-delay="400">
+            <div class="d-flex shadow p-3
+            align-items-center justify-content-center">
+                  <i class="bi bi-emoji-frown me-3 color-1"></i>
+                  <div>
+                    <span class="fs-3 fw-bold  purecounter" 
+                            data-purecounter-start="0"
+            data-purecounter-end="125">0</span>
+                    <p>شکایت مردم</p>
+                  </div>
+                </div>
+          </div>
+          <div class="col-md-6 col-lg-3"  data-aos="fade-up"   data-aos-delay="400">
+            <div class="d-flex shadow p-3
+            align-items-center justify-content-center">
+                  <i class="bi bi-headset  me-3 color-2"></i>
+                  <div>
+                    <span class="fs-3 fw-bold  purecounter" 
+                            data-purecounter-start="0"
+            data-purecounter-end="2843">0</span>
+                    <p>تماس مردم</p>
+                  </div>
+                </div>
+          </div>
+          <div class="col-md-6 col-lg-3"  data-aos="fade-up"   data-aos-delay="400">
+            <div class="d-flex shadow p-3
+            align-items-center justify-content-center">
+            <i class="bi bi-envelope-paper-heart me-3 color-3"></i>
+            <div>
+              <span class="fs-3 fw-bold  purecounter" 
+                      data-purecounter-start="0"
+      data-purecounter-end="739">0</span>
+              <p>پشنهاد مردم</p>
+            </div>
+          </div>
+    </div>
+  </div>
+</div>
+</section>
+<!-- six -->
+    <section class="service overflow-hidden">
+      <div class="container">
+        <div class="row">
+          <h2 class="fw-bold">خدمات ما</h2>
+          <h4 class="h4">در کافه طبیعت شما از هر نوع خدمات برخودار هستید.</h4>
+        </div>
+        <div class="row">
+          <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+           <div class="service1 blue">
+            <i class="fas fa-envelope icon"></i>
+            <h3 class="fw-bold mt-3">  خدمات ما</h3>
+            <p class=" mt-3">کافه طبیعت جایی‌ست که طعم خوش قهوه با آرامش طبیعت در هم آمیخته است. در این کافه، صدای پرندگان، بوی درختان و منظره‌ای سرسبز، تجربه‌ای متفاوت از نوشیدن را برای مهمانان فراهم می‌کند؛ .</p>
+            <a class="read mt-5" href="#">
+              <span>مشاهده بیشتر</span>
+              <i class="fas fa-long-arrow-alt-left"></i>
+            </a>
+           </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+            <div class="service1 blue">
+             <i class="fas fa-comment icon"></i>
+             <h3 class="fw-bold mt-3">  خدمات ما</h3>
+             <p class=" mt-3">کافه طبیعت جایی‌ست که طعم خوش قهوه با آرامش طبیعت در هم آمیخته است. در این کافه، صدای پرندگان، بوی درختان و منظره‌ای سرسبز، تجربه‌ای متفاوت از نوشیدن را برای مهمانان فراهم می‌کند؛ .</p>
+             <a class="read mt-5" href="#">
+               <span>مشاهده بیشتر</span>
+               <i class="fas fa-long-arrow-alt-left"></i>
+             </a>
+            </div>
+           </div>
+
+           <div class="col-md-6 col-lg-4 " data-aos="zoom-in">
+            <div class="service1 blue">
+             <i class="fas fa-clock icon"></i>
+             <h3 class="fw-bold mt-3">  خدمات ما</h3>
+             <p class=" mt-3">کافه طبیعت جایی‌ست که طعم خوش قهوه با آرامش طبیعت در هم آمیخته است. در این کافه، صدای پرندگان، بوی درختان و منظره‌ای سرسبز، تجربه‌ای متفاوت از نوشیدن را برای مهمانان فراهم می‌کند؛ .</p>
+             <a class="read mt-5" href="#">
+               <span>مشاهده بیشتر</span>
+               <i class="fas fa-long-arrow-alt-left"></i>
+             </a>
+            </div>
+           </div>
+        </div>
+      </div>
+    </section>
+<!-- seven -->
+    <section class="py-5 price overflow-hidden">
+      <div class="container">
+        <div class="row ">
+           <h2 class="fw-bold">قیمت ها</h2>
+           <p>شما در کافه طبیعت با قیمت مناسب میتوانید خرید کنید.</p>
+        </div>
+        <div class="row text-center">
+           <div class="col-md-6 col-lg-3 " data-aos="flip-right" data-aos-delay="200">
+            <div class="card shadow ">
+                 <div class="card-body">
+                   <h4 class="fw-bold" style="  color: #E2A16F;">رایگان</h4>
+                   <div>10 <sup>افغانی</sup>/در ماه</div>
+                   <img src="photos/WhatsApp Image 2025-10-24 at 14.45.07_7fc812cd.jpg" class="img-fluid p-2 img22" alt="">
+                   <ul class="list-unstyled text-center">
+                     <li>900قیمت کاپوچینو </li>
+                     <li > 900قیمت لته </li>
+                     <li > 700قیمت دالگونا</li>
+                     <li class="text-muted text-decoration-line-through"> 100قیمت اسپرسو</li>
+                     <li class="text-muted text-decoration-line-through"> 1000قیمت امریکنو</li>
+                   </ul>
+                <button class="btn btn-outline-dark mt-2">خرید</button>
+                 </div>
+            </div>
+           </div>
+
+           <div class="col-md-6 col-lg-3 " data-aos="flip-right" data-aos-delay="300">
+            <div class="card shadow ">
+                 <div class="card-body">
+                   <h4 class="fw-bold" style="  color: #E2A16F;">رایگان</h4>
+                   <div>10 <sup>افغانی</sup>/در ماه</div>
+                   <img src="photos/WhatsApp Image 2025-10-20 at 17.24.56_18a368ea.jpg" class="img-fluid p-2 img22" alt="">
+                   <ul class="list-unstyled text-center">
+                     <li>900قیمت کاپوچینو </li>
+                     <li > 900قیمت لته </li>
+                     <li > 700قیمت دالگونا</li>
+                     <li class="text-muted text-decoration-line-through"> 100قیمت اسپرسو</li>
+                     <li class="text-muted text-decoration-line-through"> 1000قیمت امریکنو</li>
+                   </ul>
+                <button class="btn btn-outline-dark mt-2">خرید</button>
+                 </div>
+            </div>
+           </div>
+
+           <div class="col-md-6 col-lg-3 " data-aos="flip-right" data-aos-delay="400">
+            <div class="card shadow ">
+                 <div class="card-body">
+                   <h4 class="fw-bold" style="  color: #E2A16F;">رایگان</h4>
+                   <div>10 <sup>افغانی</sup>/در ماه</div>
+                   <img src="photos/WhatsApp Image 2025-10-22 at 10.23.13_9a3ef1d2.jpg" class="img-fluid p-2 img22" alt="">
+                   <ul class="list-unstyled text-center">
+                     <li>900قیمت کاپوچینو </li>
+                     <li > 900قیمت لته </li>
+                     <li > 700قیمت دالگونا</li>
+                     <li class="text-muted text-decoration-line-through"> 100قیمت اسپرسو</li>
+                     <li class="text-muted text-decoration-line-through"> 1000قیمت امریکنو</li>
+                   </ul>
+                <button class="btn btn-outline-dark mt-2">خرید</button>
+                 </div>
+            </div>
+           </div>
+
+           <div class="col-md-6 col-lg-3 " data-aos="flip-right" data-aos-delay="500">
+            <div class="card shadow ">
+                 <div class="card-body">
+                   <h4 class="fw-bold" style="  color: #E2A16F;">رایگان</h4>
+                   <div>10 <sup>افغانی</sup>/در ماه</div>
+                   <img src="photos/WhatsApp Image 2025-10-23 at 18.22.38_51be914b.jpg" class="img-fluid p-2 img22" alt="">
+                   <ul class="list-unstyled text-center">
+                     <li>900قیمت کاپوچینو </li>
+                     <li > 900قیمت لته </li>
+                     <li > 700قیمت دالگونا</li>
+                     <li class="text-muted text-decoration-line-through"> 100قیمت اسپرسو</li>
+                     <li class="text-muted text-decoration-line-through"> 1000قیمت امریکنو</li>
+                   </ul>
+                <button class="btn btn-outline-dark mt-2">خرید</button>
+                 </div>
+            </div>
+           </div>
+
+        </div>
+      </div>
+    </section>
+<!-- eight -->
+    <section class="cantact py-5 overflow-hidden">
+      <div class="container">
+        <div class="row text-center mb-4">
+         <h1 class="fw-bold h3">ارتباط با ما</h1>
+        </div>
+        <div class="row gy-3 ">
+    <div class="col-lg-6">
+        <div class="row gy-3">
+          <div class="col-md-6">
+            <div class="info-box">
+              <i class="fas fa-home"></i>
+              <h5 class="fw-bold ">آدرس</h5>
+              <p>آدرس  <br> هرات افغنستان</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="info-box">
+              <i class="fas fa-phone"></i>
+              <h5 class="fw-bold ">تماس با ما</h5>
+              <p>
+                0790237077 <br>  073376773
+                 </p>
+            </div>
+          </div>
+          <div class="col-md-6 ">
+            <div class="info-box">
+              <i class="fas fa-envelope"></i>
+              <h5 class="fw-bold ">ایمیل</h5>
+              <p> ایمیل آدرس<br>shiwaquraishi@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="info-box">
+              <i class="fas fa-heart"></i>
+              <h5 class="fw-bold ">حمایت</h5>
+              <p>حمایت شما  <br> افتخار ما</p>
+            </div>
+          </div>
+        </div>
+    </div>
+    <div class="col-lg-6">
+
+      <form class="form" action="#">
+       <div class="row gy-4">
+
+        <div class="col-md-6">
+          <label class="form-label">نام</label>
+          <input class="form-control" type="text">
+         </div>
+
+         <div class="col-md-6">
+          <label class="form-label">ایمیل</label>
+          <input class="form-control" type="email">
+         </div>
+
+         <div class="col-md-12">
+          <label class="form-label">موضوع</label>
+          <input class="form-control" type="email">
+         </div>
+
+         <div class="col-md-6">
+          <label class="form-label">متن پیام</label>
+          <textarea class="form-control" rows="2"></textarea>
+         </div>
+         
+        <div class="col-md-12 text-center">
+          <button class=" btn btn2 ">ارسال پیام</button>
+        </div>
+
+       </div>
+
+      </form>
+    </div>
+        </div>
+      </div>
+    </section>
+<!-- footer -->
+    <footer class="footer py-5 overflow-hidden">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-5 offset-lg-1">
+            <h2 class="fw-bold">MoonCafe</h2>
+            <p class="text-dark mt-3">کافه صدای پرندگان، بوی درختان و منظره‌ای سرسبز، تجربه‌ای متفاوت از نوشیدن را برای مهمانان فراهم می‌کند؛ جایی برای رهایی از شلوغی شهر و لذت بردن از لحظه‌ها.</p>
+            <div class="link">
+              <a href=""><i class="fab fa-whatsapp"></i></a>
+              <a href=""><i class="fab fa-instagram"></i></a>
+              <a href=""><i class="fab fa-telegram"></i></a>
+              <a href=""><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-6">
+            <h5>لینک ها</h5>
+            <hr class="bg-warning">
+            <ul class="list-unstyled fl">
+            <li>
+              <a href=""><i class="fas fa-angle-left"></i>صفحه اصلی</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-angle-left"></i>صفحه اصلی</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-angle-left"></i>صفحه اصلی</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-angle-left"></i>صفحه اصلی</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-angle-left"></i>صفحه اصلی</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-angle-left"></i>صفحه اصلی</a>
+            </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-6">
+            <h5>لینک ها</h5>
+            <hr class="bg-warning">
+            <ul class="list-unstyled fl">
+            <li>
+              <a href=""><i class="fas fa-angle-left"></i>صفحه اصلی</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-angle-left"></i>صفحه اصلی</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-angle-left"></i>صفحه اصلی</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-angle-left"></i>صفحه اصلی</a>
+            </li>
+            
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-6">
+            <h5>لینک ها</h5>
+            <hr class="bg-warning">
+            <ul class="list-unstyled fl">
+            <li>
+              <a href=""><i class="fas fa-angle-left"></i>صفحه اصلی</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-angle-left"></i>صفحه اصلی</a>
+            </li>
+            <li>
+              <a href=""><i class="fas fa-angle-left"></i>صفحه اصلی</a>
+            </li>
+            
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="container-fluid text-center py-4" style=" background-color: rgba(226, 161, 111, 0.596);">
+        <h4 class="fw-bold">MoonCafe</h4>
+        <p>به کافه  طبیعت همیشه سر بزنید و لذت ببرید.</p>
+      </div>
+    </footer>
+    <!-- script -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    integrity="sha384-/bQdsTh/da6pkI1MST/rw(FNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ"
+    crossorigin-"anonymous"
+    </script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" 
+integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@srexi/purecounterjs/dist/purecounter_vanilla.js"></script>
+<script>
+    new PureCounter();
+</script>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+AOS.init();
+</script>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script> -->
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- PureCounter -->
+<script src="https://cdn.jsdelivr.net/npm/@srexi/purecounterjs/dist/purecounter_vanilla.js"></script>
+<script>new PureCounter();</script>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>AOS.init();</script>
+</body>
+
+
+
+</html>
